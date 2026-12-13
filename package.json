@@ -14,10 +14,11 @@
     "deno"
   ],
   "author": "Takayuki Kamiyama",
-  "license": "VIM",
+  "license": "Vim",
   "dependencies": {
     "@popperjs/core": "^2.11.8",
-    "bootstrap": "^5.3.8",
+    "bootstrap": "^5.3.9",
+    "deno": "^2.9.9",
     "ejs": "^7.0.2",
     "express": "^5.3.0",
     "log4js": "^6.9.1",
@@ -25,12 +26,11 @@
     "npm-check-updates": "^23.1.1",
     "serve-favicon": "^2.5.1",
     "ts-node": "^10.9.2",
-    "typescript": "^7.0.2",
-    "deno": "^2.9.6"
+    "typescript": "^7.0.2"
   },
   "devDependencies": {
     "@types/express": "^5.0.6",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.12",
     "@types/serve-favicon": "^2.5.7"
   }
 }
