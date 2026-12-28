@@ -12,7 +12,7 @@
 # Update, package.json
 ncu -u
 
-# Manages, yarn
+# Manages, dependency librarys.
 yarn install
 yarn upgrade
 ```
@@ -23,11 +23,25 @@ npm install -g forever
 npm install -g jn-server
 npm install -g ts-node
 
-# gem install
+# ① Rubygems
 gem install sheltered-girl
 
-# deno run / jnserver
+# ② Gemfile
+cd newworld
+bundle install
+
+※ ①②, Please perform one of the following actions.
+
+# ① Git
 git clone git@github.com:takkii/json-server.git
+
+# ② heats
+heats make json-server takkii json-server
+heats branch json-server takkii json-server dev
+
+※ ①②, Please perform one of the following actions.
+
+# Run
 cd json-server/bin
 deno run --allow-env=. jnserver 1337 cdae648a-7d2f-40c8-bcc8-297335e27f67
 Allow? [y/n/A] (y = yes, allow; n = no, deny; A = allow all net permissions) > A
@@ -38,8 +52,8 @@ cd $HOME
 git clone git@github.com:takkii/newworld.git
 
 # ① sheltered-girl run
-sheltered-girl -p ~/newworld/json/data.json http://localhost:1337/datas
-sheltered-girl post ~/newworld/json/data.json http://localhost:1337/datas
+lady -p ~/newworld/json/data.json http://localhost:1337/datas
+lady post ~/newworld/json/data.json http://localhost:1337/datas
 
 # Move to Project.
 cd newworld/json
@@ -87,7 +101,7 @@ forever stop app.ts
 ```javascript
 yarn licenses v1.22.22
 ├─ Apache-2.0
-│  ├─ @typescript/typescript-win32-x64@7.0.2
+│  ├─ @typescript/typescript-win32-x64@7.1.2
 │  │  ├─ URL: https://github.com/microsoft/TypeScript.git
 │  │  ├─ VendorName: Microsoft Corp.
 │  │  └─ VendorUrl: https://www.typescriptlang.org/
@@ -98,35 +112,28 @@ yarn licenses v1.22.22
 │  ├─ log4js@6.9.1
 │  │  ├─ URL: https://github.com/log4js-node/log4js-node.git
 │  │  └─ VendorUrl: https://log4js-node.github.io/log4js-node/
-│  ├─ npm-check-updates@22.2.3
-│  │  ├─ URL: git+https://github.com/raineorshine/npm-check-updates.git
-│  │  ├─ VendorName: Tomas Junnonen
-│  │  └─ VendorUrl: https://github.com/raineorshine/npm-check-updates
 │  ├─ npm-check-updates@23.1.1
 │  │  ├─ URL: git+https://github.com/raineorshine/npm-check-updates.git
 │  │  ├─ VendorName: Tomas Junnonen
 │  │  └─ VendorUrl: https://github.com/raineorshine/npm-check-updates
-│  ├─ typescript@6.0.3
-│  │  ├─ URL: https://github.com/microsoft/TypeScript.git
-│  │  ├─ VendorName: Microsoft Corp.
-│  │  └─ VendorUrl: https://www.typescriptlang.org/
-│  └─ typescript@7.0.2
+│  └─ typescript@7.1.2
 │     ├─ URL: https://github.com/microsoft/TypeScript.git
 │     ├─ VendorName: Microsoft Corp.
 │     └─ VendorUrl: https://www.typescriptlang.org/
+├─ BlueOak-1.0.0
+│  └─ graceful-fs@4.2.12
+│     └─ URL: https://github.com/isaacs/node-graceful-fs
 ├─ BSD-3-Clause
 │  ├─ diff@4.0.4
 │  │  └─ URL: git://github.com/kpdecker/jsdiff.git
-│  └─ qs@6.17.1
+│  └─ qs@6.17.2
 │     ├─ URL: https://github.com/ljharb/qs.git
 │     └─ VendorUrl: https://github.com/ljharb/qs
 ├─ ISC
-│  ├─ flatted@3.4.2
+│  ├─ flatted@3.6.1
 │  │  ├─ URL: git+https://github.com/WebReflection/flatted.git
 │  │  ├─ VendorName: Andrea Giammarchi
 │  │  └─ VendorUrl: https://github.com/WebReflection/flatted#readme
-│  ├─ graceful-fs@4.2.11
-│  │  └─ URL: https://github.com/isaacs/node-graceful-fs
 │  ├─ inherits@2.0.4
 │  │  └─ URL: git://github.com/isaacs/inherits
 │  ├─ make-error@1.3.6
@@ -148,14 +155,14 @@ yarn licenses v1.22.22
 └─ MIT
    ├─ @cspotcode/source-map-support@0.8.1
    │  └─ URL: https://github.com/cspotcode/node-source-map-support
-   ├─ @deno/win32-x64@2.9.6
+   ├─ @deno/win32-x64@2.9.10
    │  ├─ URL: git+https://github.com/denoland/deno.git
    │  ├─ VendorName: David Sherret
    │  └─ VendorUrl: https://deno.land/
-   ├─ @jridgewell/resolve-uri@3.1.2
+   ├─ @jridgewell/resolve-uri@3.1.3
    │  ├─ URL: https://github.com/jridgewell/resolve-uri
    │  └─ VendorName: Justin Ridgewell
-   ├─ @jridgewell/sourcemap-codec@1.5.5
+   ├─ @jridgewell/sourcemap-codec@1.6.0
    │  ├─ URL: git+https://github.com/jridgewell/sourcemaps.git
    │  ├─ VendorName: Justin Ridgewell
    │  └─ VendorUrl: https://github.com/jridgewell/sourcemaps/tree/main/packages/sourcemap-codec
@@ -165,7 +172,7 @@ yarn licenses v1.22.22
    ├─ @popperjs/core@2.11.8
    │  ├─ URL: https://github.com/popperjs/popper-core.git
    │  └─ VendorName: Federico Zivolo
-   ├─ @tsconfig/node10@1.0.12
+   ├─ @tsconfig/node10@1.0.14
    │  └─ URL: https://github.com/tsconfig/bases.git
    ├─ @tsconfig/node12@1.0.11
    │  └─ URL: https://github.com/tsconfig/bases.git
@@ -173,13 +180,13 @@ yarn licenses v1.22.22
    │  └─ URL: https://github.com/tsconfig/bases.git
    ├─ @tsconfig/node16@1.0.4
    │  └─ URL: https://github.com/tsconfig/bases.git
-   ├─ @types/body-parser@1.19.6
+   ├─ @types/body-parser@2.2.0
    │  ├─ URL: https://github.com/DefinitelyTyped/DefinitelyTyped.git
    │  └─ VendorUrl: https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/body-parser
    ├─ @types/connect@3.4.38
    │  ├─ URL: https://github.com/DefinitelyTyped/DefinitelyTyped.git
    │  └─ VendorUrl: https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/connect
-   ├─ @types/express-serve-static-core@5.1.1
+   ├─ @types/express-serve-static-core@5.1.5
    │  ├─ URL: https://github.com/DefinitelyTyped/DefinitelyTyped.git
    │  └─ VendorUrl: https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/express-serve-static-core
    ├─ @types/express@5.0.6
@@ -188,10 +195,7 @@ yarn licenses v1.22.22
    ├─ @types/http-errors@2.0.5
    │  ├─ URL: https://github.com/DefinitelyTyped/DefinitelyTyped.git
    │  └─ VendorUrl: https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/http-errors
-   ├─ @types/node@25.9.2
-   │  ├─ URL: https://github.com/DefinitelyTyped/DefinitelyTyped.git
-   │  └─ VendorUrl: https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/node
-   ├─ @types/node@26.6.6
+   ├─ @types/node@26.6.12
    │  ├─ URL: https://github.com/DefinitelyTyped/DefinitelyTyped.git
    │  └─ VendorUrl: https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/node
    ├─ @types/qs@6.15.1
@@ -214,12 +218,20 @@ yarn licenses v1.22.22
    ├─ acorn-walk@8.3.5
    │  ├─ URL: https://github.com/acornjs/acorn.git
    │  └─ VendorUrl: https://github.com/acornjs/acorn
-   ├─ acorn@8.16.0
+   ├─ acorn@8.19.2
    │  ├─ URL: git+https://github.com/acornjs/acorn.git
    │  └─ VendorUrl: https://github.com/acornjs/acorn
    ├─ arg@4.1.3
    │  ├─ URL: https://github.com/zeit/arg.git
    │  └─ VendorName: Josh Junon
+   ├─ async-function@1.0.0
+   │  ├─ URL: git+https://github.com/ljharb/async-function.git
+   │  ├─ VendorName: Jordan Harbamd
+   │  └─ VendorUrl: https://github.com/ljharb/async-function#readme
+   ├─ async-generator-function@1.0.0
+   │  ├─ URL: git+https://github.com/ljharb/async-generator-function.git
+   │  ├─ VendorName: Jordan Harbamd
+   │  └─ VendorUrl: https://github.com/ljharb/async-generator-function#readme
    ├─ body-parser@2.4.0
    │  └─ URL: https://github.com/expressjs/body-parser.git
    ├─ bootstrap@5.3.9
@@ -240,9 +252,6 @@ yarn licenses v1.22.22
    │  └─ VendorUrl: https://github.com/ljharb/call-bound#readme
    ├─ content-disposition@2.0.1
    │  ├─ URL: https://github.com/jshttp/content-disposition.git
-   │  └─ VendorName: Douglas Christopher Wilson
-   ├─ content-type@2.0.0
-   │  ├─ URL: https://github.com/jshttp/content-type.git
    │  └─ VendorName: Douglas Christopher Wilson
    ├─ content-type@2.1.0
    │  ├─ URL: https://github.com/jshttp/content-type.git
@@ -266,7 +275,7 @@ yarn licenses v1.22.22
    │  ├─ URL: git://github.com/debug-js/debug.git
    │  ├─ VendorName: Josh Junon
    │  └─ VendorUrl: https://github.com/qix-
-   ├─ deno@2.9.6
+   ├─ deno@2.9.10
    │  ├─ URL: git+https://github.com/denoland/deno.git
    │  ├─ VendorName: the Deno authors
    │  └─ VendorUrl: https://deno.com/
@@ -281,7 +290,7 @@ yarn licenses v1.22.22
    │  ├─ URL: https://github.com/jonathanong/ee-first.git
    │  ├─ VendorName: Jonathan Ong
    │  └─ VendorUrl: http://jongleberry.com
-   ├─ encodeurl@2.0.0
+   ├─ encodeurl@2.0.3
    │  └─ URL: https://github.com/pillarjs/encodeurl.git
    ├─ es-define-property@1.0.1
    │  ├─ URL: git+https://github.com/ljharb/es-define-property.git
@@ -332,7 +341,11 @@ yarn licenses v1.22.22
    │  ├─ URL: https://github.com/Raynos/function-bind.git
    │  ├─ VendorName: Raynos
    │  └─ VendorUrl: https://github.com/Raynos/function-bind
-   ├─ get-intrinsic@1.3.0
+   ├─ generator-function@2.0.1
+   │  ├─ URL: git+https://github.com/TimothyGu/generator-function.git
+   │  ├─ VendorName: Jordan Harbamd
+   │  └─ VendorUrl: https://github.com/TimothyGu/generator-function#readme
+   ├─ get-intrinsic@1.3.2
    │  ├─ URL: git+https://github.com/ljharb/get-intrinsic.git
    │  ├─ VendorName: Jordan Harband
    │  └─ VendorUrl: https://github.com/ljharb/get-intrinsic#readme
@@ -356,11 +369,7 @@ yarn licenses v1.22.22
    │  ├─ URL: https://github.com/jshttp/http-errors.git
    │  ├─ VendorName: Jonathan Ong
    │  └─ VendorUrl: http://jongleberry.com
-   ├─ iconv-lite@0.7.2
-   │  ├─ URL: https://github.com/pillarjs/iconv-lite.git
-   │  ├─ VendorName: Alexander Shtuchkin
-   │  └─ VendorUrl: https://github.com/pillarjs/iconv-lite
-   ├─ iconv-lite@0.7.3
+   ├─ iconv-lite@0.7.4
    │  ├─ URL: https://github.com/pillarjs/iconv-lite.git
    │  ├─ VendorName: Alexander Shtuchkin
    │  └─ VendorUrl: https://github.com/pillarjs/iconv-lite
@@ -370,10 +379,6 @@ yarn licenses v1.22.22
    ├─ is-promise@4.0.0
    │  ├─ URL: https://github.com/then/is-promise.git
    │  └─ VendorName: ForbesLindesay
-   ├─ jn-server@1.1.0
-   │  ├─ URL: https://github.com/takkii/json-server.git
-   │  ├─ VendorName: Takayuki Kamiyama
-   │  └─ VendorUrl: http://pieceof.shop/
    ├─ jsonfile@4.0.0
    │  ├─ URL: git@github.com:jprichardson/node-jsonfile.git
    │  └─ VendorName: JP Richardson
@@ -381,7 +386,7 @@ yarn licenses v1.22.22
    │  ├─ URL: git+https://github.com/es-shims/math-intrinsics.git
    │  ├─ VendorName: Jordan Harband
    │  └─ VendorUrl: https://github.com/es-shims/math-intrinsics#readme
-   ├─ media-typer@1.1.0
+   ├─ media-typer@1.1.1
    │  ├─ URL: https://github.com/jshttp/media-typer.git
    │  └─ VendorName: Douglas Christopher Wilson
    ├─ merge-descriptors@2.0.0
@@ -392,7 +397,7 @@ yarn licenses v1.22.22
    │  └─ URL: https://github.com/jshttp/mime-types.git
    ├─ ms@2.1.3
    │  └─ URL: https://github.com/vercel/ms.git
-   ├─ negotiator@1.0.0
+   ├─ negotiator@1.1.0
    │  └─ URL: https://github.com/jshttp/negotiator.git
    ├─ node-domexception@1.0.0
    │  ├─ URL: git+https://github.com/jimmywarting/node-domexception.git
@@ -402,11 +407,11 @@ yarn licenses v1.22.22
    │  ├─ URL: https://github.com/node-fetch/node-fetch.git
    │  ├─ VendorName: David Frank
    │  └─ VendorUrl: https://github.com/node-fetch/node-fetch
-   ├─ object-inspect@1.13.4
-   │  ├─ URL: git://github.com/inspect-js/object-inspect.git
+   ├─ object-inspect@1.14.0
+   │  ├─ URL: ssh://github.com/inspect-js/object-inspect.git
    │  ├─ VendorName: James Halliday
    │  └─ VendorUrl: https://github.com/inspect-js/object-inspect
-   ├─ on-finished@2.4.1
+   ├─ on-finished@2.4.2
    │  └─ URL: https://github.com/jshttp/on-finished.git
    ├─ parseurl@1.3.3
    │  └─ URL: https://github.com/pillarjs/parseurl.git
@@ -415,7 +420,7 @@ yarn licenses v1.22.22
    ├─ proxy-addr@2.0.8
    │  ├─ URL: https://github.com/jshttp/proxy-addr.git
    │  └─ VendorName: Douglas Christopher Wilson
-   ├─ range-parser@1.2.1
+   ├─ range-parser@1.3.0
    │  ├─ URL: https://github.com/jshttp/range-parser.git
    │  ├─ VendorName: TJ Holowaychuk
    │  └─ VendorUrl: http://tjholowaychuk.com
@@ -427,7 +432,7 @@ yarn licenses v1.22.22
    │  ├─ URL: git+https://github.com/davidmarkclements/rfdc.git
    │  ├─ VendorName: David Mark Clements
    │  └─ VendorUrl: https://github.com/davidmarkclements/rfdc#readme
-   ├─ router@2.2.0
+   ├─ router@2.3.0
    │  ├─ URL: https://github.com/pillarjs/router.git
    │  └─ VendorName: Douglas Christopher Wilson
    ├─ safe-buffer@5.2.1
@@ -477,9 +482,6 @@ yarn licenses v1.22.22
    │  └─ VendorUrl: https://typestrong.org/ts-node
    ├─ type-is@2.1.0
    │  └─ URL: https://github.com/jshttp/type-is.git
-   ├─ undici-types@7.24.6
-   │  ├─ URL: git+https://github.com/nodejs/undici.git
-   │  └─ VendorUrl: https://undici.nodejs.org/
    ├─ undici-types@8.9.0
    │  ├─ URL: git+https://github.com/nodejs/undici.git
    │  └─ VendorUrl: https://undici.nodejs.org/
@@ -504,16 +506,7 @@ yarn licenses v1.22.22
       ├─ URL: https://github.com/sindresorhus/yn.git
       ├─ VendorName: Sindre Sorhus
       └─ VendorUrl: sindresorhus.com
-Done in 0.81s.
+Done in 0.25s.
 ```
 
-### 削除
-
-```markdown
-   ├─ jn-server@1.1.0
-   │  ├─ URL: https://github.com/takkii/json-server.git
-   │  ├─ VendorName: Takayuki Kamiyama
-   │  └─ VendorUrl: http://pieceof.shop/
-```
-
-_更新履歴: 2026/11/22 🔄_
+_更新履歴: 2026/12/29 🔄_
