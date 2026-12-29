@@ -50,29 +50,15 @@ Allow? [y/n/A] (y = yes, allow; n = no, deny; A = allow all net permissions) > A
 # deno run allow all
 deno --allow-all jnserver 1337 cdae648a-7d2f-40c8-bcc8-297335e27f67
 
-# New Tab or Window.
-cd $HOME
-git clone git@github.com:takkii/newworld.git
-
-# ① sheltered-girl run
+# sheltered-girl post
 lady -p ~/newworld/json/data.json http://localhost:1337/datas
 lady post ~/newworld/json/data.json http://localhost:1337/datas
 
-# Move to Project.
-cd newworld/json
-
-# ② ts-node run
-ts-node toss.ts
-
-# ③ deno run
-deno run --allow-env=. toss.ts
-Allow? [y/n/A] (y = yes, allow; n = no, deny; A = allow all net permissions) > A
-> I'm Select all A
-
-※ ①②③, Please perform one of the following actions.
+※ Please perform one of the following actions.
 
 # Move, newworld project.
-cd ..
+cd $HOME
+git clone git@github.com:takkii/newworld.git
 
 # ts-node(deprecated): http://localhost:3000
 ts-node app.ts 3000 localhost 1337 datas
