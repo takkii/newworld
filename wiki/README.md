@@ -20,7 +20,7 @@ yarn upgrade
 ```markdown
 # npm install
 npm install -g forever
-npm install -g jn-server
+npm install -g deno
 npm install -g ts-node
 
 # ① Rubygems
