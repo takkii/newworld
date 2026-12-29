@@ -41,11 +41,14 @@ heats branch json-server takkii json-server dev
 
 ※ ①②, Please perform one of the following actions.
 
-# Run
+# deno run allow select
 cd json-server/bin
 deno run --allow-env=. jnserver 1337 cdae648a-7d2f-40c8-bcc8-297335e27f67
 Allow? [y/n/A] (y = yes, allow; n = no, deny; A = allow all net permissions) > A
-> I'm Select all A 
+> I'm Select all A
+
+# deno run allow all
+deno --allow-all jnserver 1337 cdae648a-7d2f-40c8-bcc8-297335e27f67
 
 # New Tab or Window.
 cd $HOME
@@ -74,10 +77,13 @@ cd ..
 # ts-node(deprecated): http://localhost:3000
 ts-node app.ts 3000 localhost 1337 datas
 
-# deno(Recommended): http://localhost:3000
+# deno(Recommended): http://localhost:3000 run allow select
 deno run --allow-env=. app.ts 3000 localhost 1337 datas
 Allow? [y/n/A] (y = yes, allow; n = no, deny; A = allow all net permissions) > A
 > I'm Select all A
+
+# deno(Recommended): http://localhost:3000 run allow all
+deno run --allow-all app.ts 3000 localhost 1337 datas
 
 # Start, perpetuation.
 forever start -v -c ts-node app.ts 3000 localhost 1337 datas
